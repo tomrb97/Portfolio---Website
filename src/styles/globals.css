@@ -1,0 +1,30 @@
+
+/* Services hero - hide scrollbar on horizontal scroll headline */
+.services-scroll-headline::-webkit-scrollbar {
+  display: none;
+}
+
+/* RTL support */
+[dir="rtl"] {
+  font-family: 'Tel Aviv Modernist', sans-serif;
+}
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4 {
+  font-family: 'Tel Aviv Modernist', sans-serif;
+  font-weight: 700;
+}
+[dir="rtl"] p,
+[dir="rtl"] span,
+[dir="rtl"] a,
+[dir="rtl"] button {
+  font-family: 'Tel Aviv Modernist', sans-serif;
+}
+/* Flip decorative left borders to right in RTL */
+[dir="rtl"] .rtl-flip {
+  border-left: none;
+  border-right: 1px solid var(--border);
+  padding-left: 0;
+  padding-right: 1rem;
+}

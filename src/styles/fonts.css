@@ -1,0 +1,52 @@
+/* Studio Tom Arbeli Brand Fonts */
+
+/* Satoshi Variable - Primary font for the entire site (display + interface) */
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../assets/fonts/Satoshi-Variable.ttf') format('truetype-variations');
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* OffBit - Secondary / accent font (replaces Newsreader) */
+@font-face {
+  font-family: 'OffBit';
+  src: url('../assets/fonts/OffBit-101.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OffBit';
+  src: url('../assets/fonts/OffBit-101Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Tel Aviv Modernist - Hebrew */
+@font-face {
+  font-family: 'Tel Aviv Modernist';
+  src: url('../assets/fonts/TelAviv-ModernistRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Tel Aviv Modernist';
+  src: url('../assets/fonts/TelAviv-ModernistBold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Handjet - Hebrew accent font (replaces New Peninim MT in RTL)         */
+/* Loaded at Regular weight (400) with default custom axes               */
+@font-face {
+  font-family: 'Handjet';
+  src: url('../assets/fonts/Handjet-VariableFont_ELGR_ELSH_wght.ttf') format('truetype-variations');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

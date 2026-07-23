@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F9F9F9" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Studio Tom Arbeli · Designing Gut Feelings</title>
+    <meta name="title" content="Studio Tom Arbeli · Designing Gut Feelings" />
+    <meta name="description" content="Strategy-driven design for brands that people actually feel. Independent design studio specializing in brand identity, UX/UI design and visual systems." />
+    <meta name="author" content="Tom Arbeli" />
+    <meta name="keywords" content="brand identity, UX/UI design, visual systems, creative direction, design studio, Israel, Tom Arbeli, premium design" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Studio Tom Arbeli · Designing Gut Feelings" />
+    <meta property="og:description" content="Strategy-driven design for brands that people actually feel." />
+    <meta property="og:site_name" content="Studio Tom Arbeli" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content="https://studiotomarbeli.netlify.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Studio Tom Arbeli · Designing Gut Feelings" />
+    <meta property="twitter:description" content="Strategy-driven design for brands that people actually feel." />
+    <meta property="twitter:image" content="https://studiotomarbeli.netlify.app/og-image.jpg" />
+    
+    <!-- Favicon - STA Icon monogram -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="canonical" href="https://studiotomarbeli.netlify.app/" />
+    
+    <!-- Preconnect to font services for performance -->
+
+    
+    <!-- Apply saved theme before paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('sta-theme');
+          if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <style>
+      html, body { height: 100%; margin: 0; }
+      #root { height: 100%; }
+      /* Prevent flash of unstyled content */
+      body { background-color: #F9F9F9; }
+      html.dark body { background-color: #212121; }
+      /* Smooth scroll for in-page anchors */
+      html { scroll-behavior: smooth; }
+      /* Hide scrollbar on hover only (subtle) */
+      @media (hover: hover) {
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #E5E5E5; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #BDBDBD; }
+        html.dark ::-webkit-scrollbar-thumb { background: #383838; }
+        html.dark ::-webkit-scrollbar-thumb:hover { background: #6E6E6E; }
+      }
+    </style>
+
+    <!-- Fonts are self-hosted via @font-face in src/styles/fonts.css (Satoshi Variable, OffBit) -->
+    <!-- No external font preconnects needed -->
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

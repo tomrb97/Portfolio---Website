@@ -1,0 +1,448 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+
+  /* Studio Tom Arbeli Brand Fonts */
+  --font-display: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-interface: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-accent: 'OffBit', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Brand Color Palette */
+  /* Primary Red */
+  --red-white: #F8C7C9;
+  --red-20: #F3A3A6;
+  --red-30: #EC6C72;
+  --red-main: #E3242C;
+  --red-50: #9D181E;
+  --red-60: #691014;
+  --red-black: #460A0D;
+
+  /* Primary Green */
+  --green-white: #A0F7E0;
+  --green-20: #7FF0D1;
+  --green-30: #4DE5BC;
+  --green-main: #0AD69F;
+  --green-50: #068865;
+  --green-60: #044E3A;
+  --green-black: #02271D;
+
+  /* Primary Blurple */
+  --blurple-white: #EEF0FE;
+  --blurple-20: #CDD1FB;
+  --blurple-30: #9BA3F7;
+  --blurple-main: #5965F2;
+  --blurple-50: #363E9A;
+  --blurple-60: #1C2059;
+  --blurple-black: #0B0D2D;
+
+  /* Neutral Colors */
+  --neutral-white: #F9F9F9;
+  --neutral-95: #F2F2F2;
+  --neutral-20: #E5E5E5;
+  --neutral-30: #BDBDBD;
+  --neutral-40: #4F4F4F;
+  --neutral-black: #111111;
+
+  /* Semantic Colors */
+  --color-success: #12B76A;
+  --color-warning: #F4B740;
+  --color-error: #F04438;
+  --color-info: #4D8DF7;
+
+  /* Mapped Colors for System Use */
+  --background: #F9F9F9;
+  --foreground: #111111;
+  --card: #FFFFFF;
+  --card-foreground: #111111;
+  --popover: #FFFFFF;
+  --popover-foreground: #111111;
+  --primary: #5965F2;
+  --primary-foreground: #FFFFFF;
+  --secondary: #FFFFFF;
+  --secondary-foreground: #111111;
+  --muted: #F9F9F9;
+  --muted-foreground: #4F4F4F;
+  --accent: #5965F2;
+  --accent-foreground: #FFFFFF;
+  --destructive: #E3242C;
+  --destructive-foreground: #FFFFFF;
+  --success: #0AD69F;
+  --success-foreground: #FFFFFF;
+  --border: #E5E5E5;
+  --input: #E5E5E5;
+  --input-background: #FFFFFF;
+  --switch-background: #E5E5E5;
+  --ring: #5965F2;
+  --radius: 0.5rem;
+
+  /* Typography Scale - Based on Brand System */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 2.5rem;
+  --text-6xl: 4rem;
+  --text-7xl: 6rem;
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+}
+
+/* ============================================================ */
+/* DARK MODE - warm charcoal (#212121) + brand green primary     */
+/* Built on a neutral charcoal ramp so the studio system adapts. */
+/* Neutral tokens are intentionally flipped so components that    */
+/* reference --neutral-black / --neutral-white as semantic        */
+/* foreground / background adapt automatically. The blurple ramp  */
+/* is remapped to brand green so the primary reads green on dark. */
+/* Images and project hero sections keep their own fixed colors.  */
+/* ============================================================ */
+.dark {
+  /* Neutral ramp - flipped, warm charcoal */
+  --neutral-white: #212121;   /* base surface (was #F9F9F9) */
+  --neutral-95: #333333;      /* faux browser chrome bar */
+  --neutral-20: #383838;      /* hairline borders (was #E5E5E5) */
+  --neutral-30: #6E6E6E;      /* faint labels (was #BDBDBD) */
+  --neutral-40: #ABABAB;      /* secondary text (was #4F4F4F) */
+  --neutral-black: #F4F4F2;   /* primary text (was #111111) */
+
+  /* Blurple ramp remapped to brand green - primary is green on dark */
+  --blurple-white: #0E3D30;   /* deep green chip background */
+  --blurple-20: #1C5F4A;      /* green chip border */
+  --blurple-30: #0AD69F;
+  --blurple-main: #0AD69F;    /* the primary, now green */
+  --blurple-50: #08B084;      /* darker green for button hover */
+
+  /* Mapped system colors */
+  --background: #212121;      /* warm charcoal, per brand */
+  --foreground: #F4F4F2;
+  --card: #2A2A2A;            /* lifted surface */
+  --card-foreground: #F4F4F2;
+  --popover: #2A2A2A;
+  --popover-foreground: #F4F4F2;
+  --primary: #0AD69F;         /* brand green */
+  --primary-foreground: #06231B;
+  --secondary: #2A2A2A;
+  --secondary-foreground: #F4F4F2;
+  --muted: #262626;
+  --muted-foreground: #ABABAB;
+  --accent: #0AD69F;
+  --accent-foreground: #06231B;
+  --destructive: #E3242C;
+  --destructive-foreground: #FFFFFF;
+  --success: #0AD69F;
+  --success-foreground: #06231B;
+  --border: #383838;
+  --input: #383838;
+  --input-background: #2A2A2A;
+  --switch-background: #383838;
+  --ring: #0AD69F;
+
+  /* Glass surface for the floating header */
+  --glass-bg: rgba(38, 38, 40, 0.55);
+  --glass-bg-strong: rgba(38, 38, 40, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  /* About page parallax scrim - stronger in dark */
+  --about-scrim-center: rgba(33, 33, 33, 0.88);
+  --about-scrim-edge:   rgba(33, 33, 33, 0.62);
+}
+
+/* Glass tokens for light mode (header uses these) */
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.4);
+  --glass-bg-strong: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  /* About page parallax scrim */
+  --about-scrim-center: rgba(249, 249, 249, 0.88);
+  --about-scrim-edge:   rgba(249, 249, 249, 0.50);
+}
+
+/* ============================================================ */
+/* FORCE-LIGHT ISLAND                                            */
+/* Project case-study pages are self-contained design worlds     */
+/* (each with its own brand palette + many fixed hero colors).    */
+/* They always render in their original light treatment, even     */
+/* when the rest of the site is in dark mode. Re-declaring the     */
+/* tokens on this wrapper overrides the inherited .dark values     */
+/* for everything inside it.                                      */
+/* ============================================================ */
+.force-light {
+  --neutral-white: #F9F9F9;
+  --neutral-95: #F2F2F2;
+  --neutral-20: #E5E5E5;
+  --neutral-30: #BDBDBD;
+  --neutral-40: #4F4F4F;
+  --neutral-black: #111111;
+
+  --blurple-white: #EEF0FE;
+  --blurple-20: #CDD1FB;
+  --blurple-30: #9BA3F7;
+  --blurple-main: #5965F2;
+  --blurple-50: #363E9A;
+
+  --background: #F9F9F9;
+  --foreground: #111111;
+  --card: #FFFFFF;
+  --card-foreground: #111111;
+  --popover: #FFFFFF;
+  --popover-foreground: #111111;
+  --primary: #5965F2;
+  --primary-foreground: #FFFFFF;
+  --secondary: #FFFFFF;
+  --secondary-foreground: #111111;
+  --muted: #F9F9F9;
+  --muted-foreground: #4F4F4F;
+  --accent: #5965F2;
+  --accent-foreground: #FFFFFF;
+  --success: #0AD69F;
+  --success-foreground: #FFFFFF;
+  --border: #E5E5E5;
+  --input: #E5E5E5;
+  --input-background: #FFFFFF;
+  --ring: #5965F2;
+}
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  /* Brief crossfade only while toggling theme (class added/removed in JS) */
+  .theme-transition,
+  .theme-transition *,
+  .theme-transition *::before,
+  .theme-transition *::after {
+    transition:
+      background-color 0.4s ease,
+      border-color 0.4s ease,
+      color 0.4s ease,
+      fill 0.4s ease !important;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-interface);
+  }
+
+  /* Reset browser default italic on <em>/<i> - italic is applied explicitly */
+  /* via fontStyle where intended (Satoshi supports it); accent-font        */
+  /* (OffBit/Handjet) usages rely on this reset since neither has a real    */
+  /* italic face and must never render obliqued.                            */
+  em, i {
+    font-style: normal;
+  }
+
+  /**
+  * Studio Tom Arbeli Typography System
+  * H1: Satoshi Medium 96px - Hero/Main Titles
+  * H2: Satoshi Bold 64px - Section Titles
+  * H3: Satoshi Medium 40px - Sub-Section Titles
+  * H4: Satoshi Bold 24px - Smaller Headlines
+  * H5: Satoshi Medium 18px - Micro Headings/Labels
+  * H6: Satoshi Light 14px - Fine Details
+  * Body: Satoshi Regular 16px
+  * Buttons: Satoshi Medium 16px
+  * Quotes: OffBit 20px
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  /* H1 + H2 use Satoshi (display weight) - h3/h4 also use Satoshi */
+  h1 {
+    font-family: var(--font-display);
+    font-size: var(--text-6xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: var(--text-4xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  h3 {
+    font-family: var(--font-interface);
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  h4 {
+    font-family: var(--font-interface);
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.4;
+  }
+
+  h5 {
+    font-family: var(--font-interface);
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h6 {
+    font-family: var(--font-interface);
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-light);
+    line-height: 1.5;
+  }
+
+  p {
+    font-family: var(--font-interface);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.7;
+  }
+
+  label {
+    font-family: var(--font-interface);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-family: var(--font-interface);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input,
+  textarea,
+  select {
+    font-family: var(--font-interface);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+
+  blockquote,
+  .quote {
+    font-family: var(--font-accent);
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-normal);
+    line-height: 1.6;
+  }
+}
+
+/* ── Stats cards: theme-aware background ─────────────────────────────── */
+.stat-card {
+  background-color: var(--background);
+}
+.stat-card:hover {
+  background-color: var(--card);
+}
+
+/* ── Mugshot bottom fade - dark mode only ────────────────────────────── */
+.mugshot-fade {
+  background: transparent;
+}
+html.dark .mugshot-fade {
+  background: linear-gradient(transparent, #111111);
+}
+
+/* ── Hero video overlay - adapts to light/dark ───────────────────────── */
+.hero-video-overlay {
+  background: linear-gradient(
+    to right,
+    rgba(249,249,249,0.88) 0%,
+    rgba(249,249,249,0.72) 30%,
+    rgba(249,249,249,0.45) 50%,
+    rgba(249,249,249,0.15) 70%,
+    rgba(249,249,249,0.04) 85%,
+    transparent 100%
+  );
+}
+html.dark .hero-video-overlay {
+  background: linear-gradient(
+    to right,
+    rgba(33,33,33,0.88) 0%,
+    rgba(33,33,33,0.72) 30%,
+    rgba(33,33,33,0.45) 50%,
+    rgba(33,33,33,0.15) 70%,
+    rgba(33,33,33,0.04) 85%,
+    transparent 100%
+  );
+}
+/* ── Hero overlay RTL (Hebrew) - gradient flips to right side ─────────── */
+html[dir="rtl"] .hero-video-overlay {
+  background: linear-gradient(
+    to left,
+    rgba(249,249,249,0.88) 0%,
+    rgba(249,249,249,0.72) 30%,
+    rgba(249,249,249,0.45) 50%,
+    rgba(249,249,249,0.15) 70%,
+    rgba(249,249,249,0.04) 85%,
+    transparent 100%
+  );
+}
+html[dir="rtl"].dark .hero-video-overlay {
+  background: linear-gradient(
+    to left,
+    rgba(33,33,33,0.88) 0%,
+    rgba(33,33,33,0.72) 30%,
+    rgba(33,33,33,0.45) 50%,
+    rgba(33,33,33,0.15) 70%,
+    rgba(33,33,33,0.04) 85%,
+    transparent 100%
+  );
+}
+
+/* ── RTL (Hebrew) font overrides ─────────────────────────────────────── */
+/* Replace Satoshi with Tel Aviv Modernist (display + interface) in Hebrew */
+/* and OffBit with Handjet Regular (accent) in Hebrew mode                 */
+html[dir="rtl"] {
+  --font-display: 'Tel Aviv Modernist', sans-serif;
+  --font-interface: 'Tel Aviv Modernist', sans-serif;
+  --font-accent: 'Handjet', 'Times New Roman', serif;
+}
+
